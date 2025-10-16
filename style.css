@@ -1,0 +1,123 @@
+/* Estilos Generales y Tipografía */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f9fc; /* Fondo suave */
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #3498db; /* Azul institucional */
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin-bottom: 5px;
+    font-size: 2.5em;
+}
+
+/* Estilos de Contenido Principal */
+main {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #3498db; /* Borde de énfasis */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #2c3e50;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+h3 {
+    color: #2980b9;
+    margin-top: 20px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* Estilos para Videos */
+.video-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-around;
+}
+
+.video-container > div {
+    text-align: center;
+    max-width: 420px;
+}
+
+/* Estilos para Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+th, td {
+    border: 1px solid #bdc3c7;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #e6f2ff;
+    color: #34495e;
+}
+
+/* Calificación Final */
+.calificacion-final {
+    font-size: 2em;
+    font-weight: bold;
+    color: #27ae60; /* Verde para la nota final */
+    text-align: center;
+    padding: 15px;
+    border: 3px solid #27ae60;
+    border-radius: 5px;
+    margin-top: 30px;
+}
+
+/* Pie de Página */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #34495e; /* Gris oscuro */
+    color: white;
+    margin-top: 50px;
+    font-size: 0.8em;
+}
+
+/* Responsividad básica (para que se vea bien en móviles) */
+@media (max-width: 768px) {
+    .video-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    iframe {
+        width: 100%;
+        height: 200px; /* Altura fija para móviles */
+    }
+    header h1 {
+        font-size: 2em;
+    }
+}
